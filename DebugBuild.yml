@@ -2,7 +2,7 @@ name:DebugBuild
 on:
   Push:
     Branches:
-      - master
+      - 3-5
 env:
 SOLUSION_FILE_PATH: project/directXGame.slnx
 
