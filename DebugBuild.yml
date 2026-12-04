@@ -1,0 +1,24 @@
+name:DebugBuild
+on:
+  Push:
+    Branches:
+      - master
+env:
+SOLUSION_FILE_PATH: project/directXGame.slnx
+
+CONFIGURATION: Debug
+
+jobs:
+  build:
+    runs-on: windows-2025-vs2026
+
+    step:
+      - name: Checkout
+        uses: action/checkout@v6
+        with:
+          msbuild-architecture: x64
+      - name:build
+        run: 
+          msbuild ${{env.SOLUSION_FILE_PATH}} /p:Platform=x64,Configration=${{env.CONFIGURATION}}
+    
+
