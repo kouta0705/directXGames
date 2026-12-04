@@ -2,6 +2,7 @@
 #include <dxgi1_6.h>
 #include <dxgidebug.h>
 #include <wrl.h>
+#include <d3d12.h>
 
 #pragma comment(lib, "dxguid.lib")
 
