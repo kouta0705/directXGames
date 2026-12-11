@@ -1,139 +1,157 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <FxCompile Include="Resources\shaders\Object3d.PS.hlsl" />
-    <FxCompile Include="Resources\shaders\Object3d.VS.hlsl" />
+    <FxCompile Include="Resources\shaders\Object3d.PS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Resources\shaders\Object3d.VS.hlsl">
+      <Filter>shader</Filter>
+    </FxCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="cpp\D3DResourceLeakChecker.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
-    <ClCompile Include="cpp\Debugcamera.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
-    <ClCompile Include="cpp\DirectXCommon.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
-    <ClCompile Include="cpp\Input.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
-    <ClCompile Include="cpp\Logger.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
     <ClCompile Include="cpp\main.cpp">
-      <Filter>cpp</Filter>
+      <Filter>main</Filter>
     </ClCompile>
     <ClCompile Include="cpp\Matrix4x4.cpp">
-      <Filter>cpp</Filter>
-    </ClCompile>
-    <ClCompile Include="cpp\StringUtility.cpp">
-      <Filter>cpp</Filter>
+      <Filter>main</Filter>
     </ClCompile>
     <ClCompile Include="cpp\Transform.cpp">
-      <Filter>cpp</Filter>
+      <Filter>main</Filter>
     </ClCompile>
     <ClCompile Include="cpp\Vector3.cpp">
-      <Filter>cpp</Filter>
+      <Filter>main</Filter>
     </ClCompile>
     <ClCompile Include="cpp\WinApp.cpp">
-      <Filter>cpp</Filter>
+      <Filter>main</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_widgets.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\D3DResourceLeakChecker.cpp">
+      <Filter>base</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_draw.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\DirectXCommon.cpp">
+      <Filter>base</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_impl_dx12.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\Logger.cpp">
+      <Filter>base</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_tables.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\StringUtility.cpp">
+      <Filter>base</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_demo.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\Input.cpp">
+      <Filter>io</Filter>
     </ClCompile>
-    <ClCompile Include="externals\imgui\imgui_impl_win32.cpp">
-      <Filter>外部CPP</Filter>
+    <ClCompile Include="cpp\Debugcamera.cpp">
+      <Filter>math</Filter>
     </ClCompile>
     <ClCompile Include="externals\imgui\imgui.cpp">
-      <Filter>外部CPP</Filter>
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_demo.cpp">
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_draw.cpp">
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_impl_dx12.cpp">
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_impl_win32.cpp">
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_tables.cpp">
+      <Filter>externals</Filter>
+    </ClCompile>
+    <ClCompile Include="externals\imgui\imgui_widgets.cpp">
+      <Filter>math</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="H\D3DResourceLeakChecker.h">
-      <Filter>H</Filter>
-    </ClInclude>
-    <ClInclude Include="H\Debugcamera.h">
-      <Filter>H</Filter>
-    </ClInclude>
-    <ClInclude Include="H\DirectXCommon.h">
-      <Filter>H</Filter>
-    </ClInclude>
-    <ClInclude Include="H\Input.h">
-      <Filter>H</Filter>
-    </ClInclude>
-    <ClInclude Include="H\Logger.h">
-      <Filter>H</Filter>
-    </ClInclude>
     <ClInclude Include="H\Matrix4x4.h">
-      <Filter>H</Filter>
+      <Filter>mainH</Filter>
     </ClInclude>
     <ClInclude Include="H\Transform.h">
-      <Filter>H</Filter>
+      <Filter>mainH</Filter>
     </ClInclude>
     <ClInclude Include="H\Vector3.h">
-      <Filter>H</Filter>
+      <Filter>mainH</Filter>
     </ClInclude>
     <ClInclude Include="H\WinApp.h">
-      <Filter>H</Filter>
-    </ClInclude>
-    <ClInclude Include="H\StringUtility.h">
-      <Filter>H</Filter>
+      <Filter>mainH</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imstb_truetype.h">
-      <Filter>外部H</Filter>
+      <Filter>imstb</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imstb_textedit.h">
-      <Filter>外部H</Filter>
+      <Filter>imstb</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imstb_rectpack.h">
-      <Filter>外部H</Filter>
+      <Filter>imstb</Filter>
     </ClInclude>
-    <ClInclude Include="externals\imgui\imconfig.h">
-      <Filter>外部H</Filter>
+    <ClInclude Include="H\D3DResourceLeakChecker.h">
+      <Filter>base</Filter>
     </ClInclude>
-    <ClInclude Include="externals\imgui\imgui_impl_win32.h">
-      <Filter>外部H</Filter>
+    <ClInclude Include="H\DirectXCommon.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="H\Logger.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="H\StringUtility.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="H\Input.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="H\Debugcamera.h">
+      <Filter>math</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imgui_impl_dx12.h">
-      <Filter>外部H</Filter>
+      <Filter>externals</Filter>
+    </ClInclude>
+    <ClInclude Include="externals\imgui\imgui_impl_win32.h">
+      <Filter>externals</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imgui.h">
-      <Filter>外部H</Filter>
+      <Filter>externals</Filter>
     </ClInclude>
     <ClInclude Include="externals\imgui\imgui_internal.h">
-      <Filter>外部H</Filter>
+      <Filter>externals</Filter>
     </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\shaders\Object3d.hlsli" />
+    <ClInclude Include="externals\imgui\imconfig.h">
+      <Filter>externals</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="externals\imgui\LICENSE.txt" />
   </ItemGroup>
   <ItemGroup>
-    <Filter Include="cpp">
+    <Filter Include="base">
+      <UniqueIdentifier>{b45d06c1-72c7-44e3-8753-403b9445f30d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="io">
+      <UniqueIdentifier>{02d81a5a-5d91-46fd-8387-face12740878}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="math">
+      <UniqueIdentifier>{9adc7a5f-3ab6-4460-8015-96bd27795ece}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shader">
+      <UniqueIdentifier>{7131f39f-8d97-4fe4-8c85-835412db7d96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main">
       <UniqueIdentifier>{f895a4e6-5f15-4818-bd48-010013ab8488}</UniqueIdentifier>
     </Filter>
-    <Filter Include="H">
-      <UniqueIdentifier>{c4c7e9a4-8b4b-4531-a9bb-57dca038b14b}</UniqueIdentifier>
+    <Filter Include="externals">
+      <UniqueIdentifier>{14d6f5ce-345f-4fb6-8608-c4614eb58129}</UniqueIdentifier>
     </Filter>
-    <Filter Include="外部H">
+    <Filter Include="imstb">
       <UniqueIdentifier>{05d05e92-86f8-4812-87e0-79bf4f8c3dd7}</UniqueIdentifier>
     </Filter>
-    <Filter Include="外部CPP">
-      <UniqueIdentifier>{a0bdb29f-4c86-4c4e-a048-fc6eddbaeb36}</UniqueIdentifier>
+    <Filter Include="mainH">
+      <UniqueIdentifier>{c4c7e9a4-8b4b-4531-a9bb-57dca038b14b}</UniqueIdentifier>
     </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shaders\Object3d.hlsli">
+      <Filter>shader</Filter>
+    </None>
   </ItemGroup>
 </Project>
