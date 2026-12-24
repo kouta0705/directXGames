@@ -63,6 +63,9 @@
     <ClCompile Include="externals\imgui\imgui_widgets.cpp">
       <Filter>math</Filter>
     </ClCompile>
+    <ClCompile Include="cpp\SpriteCommon.cpp">
+      <Filter>base</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="H\Matrix4x4.h">
@@ -118,6 +121,9 @@
     </ClInclude>
     <ClInclude Include="externals\imgui\imconfig.h">
       <Filter>externals</Filter>
+    </ClInclude>
+    <ClInclude Include="H\SpriteCommon.h">
+      <Filter>base</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

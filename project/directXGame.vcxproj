@@ -143,6 +143,7 @@
     <ClCompile Include="cpp\D3DResourceLeakChecker.cpp" />
     <ClCompile Include="cpp\Debugcamera.cpp" />
     <ClCompile Include="cpp\DirectXCommon.cpp" />
+    <ClCompile Include="cpp\SpriteCommon.cpp" />
     <ClCompile Include="externals\imgui\imgui.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
     </ClCompile>
@@ -189,6 +190,7 @@
     <ClInclude Include="H\Input.h" />
     <ClInclude Include="H\Logger.h" />
     <ClInclude Include="H\Matrix4x4.h" />
+    <ClInclude Include="H\SpriteCommon.h" />
     <ClInclude Include="H\StringUtility.h" />
     <ClInclude Include="H\Transform.h" />
     <ClInclude Include="H\Vector3.h" />

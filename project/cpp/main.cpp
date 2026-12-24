@@ -21,6 +21,8 @@
 #include "WinApp.h"
 // DirectX基盤
 #include "DirectXCommon.h"
+// スプライト共通部
+#include "SpriteCommon.h"
 // ログ出力
 #include "Logger.h"
 // 文字列変換
@@ -365,6 +367,10 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
     // DirectXの初期化
     dxCommon = new DirectXCommon();
     dxCommon->Initialize(winApp);
+
+    // スプライト共通部の初期化
+    SpriteCommon* spriteCommon = new SpriteCommon();
+    spriteCommon->Initialize(dxCommon);
 
     // ======================================================
     // 初期化部分 (device / commandList / DXCの各オブジェクトなどは dxCommon のgetter経由で取得する)
@@ -788,7 +794,10 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
         //}
         //commandList->DrawInstanced(UINT(modelData.vertices.size()), 1, 0, 0);
 
-        // ルートパラメータ3(ライト)はモデルの描画で設定していたが、ここで設定しておく
+        // Spriteの描画準備。Spriteの描画に共通のグラフィックスコマンドを積む
+        spriteCommon->SetCommonDrawSettings();
+
+        // ライトはルートシグネチャをセットした後に設定する
         commandList->SetGraphicsRootConstantBufferView(3, directionalLightResource->GetGPUVirtualAddress());
 
         // Spriteの描画
@@ -814,6 +823,9 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
     xAudio2.Reset();
     // 音声データ解放
     SoundUnload(&soundData1);
+
+    // スプライト共通部の解放 (DirectXCommonより先に解放する)
+    delete spriteCommon;
 
     // DirectX解放 (ImGui終了・フェンスイベントのクローズはデストラクタで行う)
     delete dxCommon;
